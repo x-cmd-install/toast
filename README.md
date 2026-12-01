@@ -26,7 +26,7 @@ Total: **5,601** lines of code across **81** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.7 / 10**
+Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.0` (2026-04-06)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-01
 - **Assets in release**: 8
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 558 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 9 · **Commits**: 1106
+- **Releases**: 63 · **Merged PRs**: 559 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 9 · **Commits**: 1107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 11 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-01 | 0 | 20 | 0 | 0 | 0 | 18 |
-| 90d | 2026-09-01 | 0 | 28 | 0 | 0 | 0 | 28 |
-| last180d | 2026-06-03 | 0 | 50 | 0 | 0 | 0 | 50 |
-| 360d | 2025-12-05 | 1 | 71 | 0 | 0 | 0 | 77 |
-| last720d | 2024-12-10 | 2 | 85 | 0 | 1 | 0 | 132 |
+| 30d | 2026-11-01 | 0 | 11 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-02 | 0 | 21 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-02 | 0 | 29 | 0 | 0 | 0 | 29 |
+| last180d | 2026-06-04 | 0 | 51 | 0 | 0 | 0 | 51 |
+| 360d | 2025-12-06 | 1 | 72 | 0 | 0 | 0 | 78 |
+| last720d | 2024-12-11 | 2 | 86 | 0 | 1 | 0 | 133 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:49:54Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:00:04Z._
