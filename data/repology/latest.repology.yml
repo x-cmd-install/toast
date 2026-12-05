@@ -29,13 +29,6 @@
   origversion: null
   status: newest
   summary: Tool for running tasks in containers
-- repo: homebrew
-  srcname: toast
-  visiblename: toast
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Tool for running tasks in containers
 - repo: macports
   srcname: devel/toast
   binname: toast
@@ -105,6 +98,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: toast
+  visiblename: toast
+  version: 0.48.0
+  origversion: null
+  status: newest
+  summary: Containerize your development and continuous integration environments
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: toast
   visiblename: toast
@@ -116,3 +120,10 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: homebrew
+  srcname: toast
+  visiblename: toast
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tool for running tasks in containers
