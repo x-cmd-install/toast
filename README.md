@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 12 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-06 | 0 | 20 | 0 | 0 | 0 | 20 |
-| 90d | 2026-09-06 | 0 | 30 | 0 | 0 | 0 | 30 |
-| last180d | 2026-06-08 | 0 | 52 | 0 | 0 | 0 | 52 |
-| 360d | 2025-12-10 | 1 | 73 | 0 | 0 | 0 | 79 |
-| last720d | 2024-12-15 | 2 | 87 | 0 | 1 | 0 | 134 |
+| 30d | 2026-11-06 | 0 | 12 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 19 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 30 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 51 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 1 | 73 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-16 | 2 | 87 | 0 | 1 | 0 | 134 |
 
 ## Release assets
 
@@ -77,15 +77,6 @@ Lowest-scoring checks:
 | [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-gnu) | 2.2 MiB | `native/linux/x64/glibc` |
 | [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/toast). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.48.0` | ✅ latest |
-| Nix unstable | `0.48.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `toast` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:47:51Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:19:54Z._
