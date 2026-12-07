@@ -42,7 +42,7 @@ x install toast
 ## 发布
 
 - **最新版本**: `v0.48.0` (2026-04-06)
-- **最近提交**: 2026-12-05
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 8 个
 
 ## 流行度
@@ -51,18 +51,18 @@ x install toast
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 560 · **开放 PR**: 0 · **已关闭 issue**: 34 · **开放 issue**: 9 · **提交数**: 1108
+- **发布数**: 63 · **已合并 PR**: 561 · **开放 PR**: 0 · **已关闭 issue**: 34 · **开放 issue**: 9 · **提交数**: 1109
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 12 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 19 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 30 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 51 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 1 | 73 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 2 | 87 | 0 | 1 | 0 | 134 |
+| 30d | 2026-11-07 | 0 | 12 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-08 | 0 | 20 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-08 | 0 | 31 | 0 | 0 | 0 | 31 |
+| last180d | 2026-06-10 | 0 | 52 | 0 | 0 | 0 | 52 |
+| 360d | 2025-12-12 | 1 | 73 | 0 | 0 | 0 | 79 |
+| last720d | 2024-12-17 | 2 | 88 | 0 | 1 | 0 | 135 |
 
 ## Release 资产
 
@@ -77,6 +77,15 @@ x install toast
 | [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-gnu) | 2.2 MiB | `native/linux/x64/glibc` |
 | [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/toast) 上共有 **12** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.48.0` | ✅ latest |
+| Nix unstable | `0.48.0` | ✅ latest |
+
 ## 改进这些数据
 
 toast 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `toast` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +95,4 @@ toast 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:19:55Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T09:09:44Z._
