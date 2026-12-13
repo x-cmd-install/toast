@@ -14,12 +14,12 @@ x install toast
 
 ## Code insight
 
-Total: **5,601** lines of code across **81** files in the top 5 languages.
+Total: **5,603** lines of code across **81** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 4,867 | 513 | 638 | 11 |
-| Yaml | 496 | 56 | 32 | 28 |
+| Yaml | 498 | 56 | 32 | 28 |
 | Sh | 196 | 66 | 65 | 31 |
 | Toml | 32 | 0 | 3 | 1 |
 | Svg | 10 | 0 | 0 | 10 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.0` (2026-04-06)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,636 · **Forks**: 39 · **Open issues**: 43 · **Contributors**: 10
+- **Stars**: 1,636 · **Forks**: 40 · **Open issues**: 44 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 563 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 9 · **Commits**: 1111
+- **Releases**: 63 · **Merged PRs**: 565 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 10 · **Commits**: 1113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 14 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-13 | 0 | 21 | 0 | 0 | 0 | 21 |
-| 90d | 2026-09-13 | 0 | 33 | 0 | 0 | 0 | 33 |
-| last180d | 2026-06-15 | 0 | 54 | 0 | 0 | 0 | 54 |
-| 360d | 2025-12-17 | 1 | 75 | 0 | 0 | 0 | 81 |
-| last720d | 2024-12-22 | 2 | 90 | 0 | 1 | 0 | 137 |
+| 30d | 2026-11-13 | 0 | 15 | 0 | 0 | 1 | 8 |
+| last60d | 2026-10-14 | 0 | 23 | 0 | 0 | 1 | 20 |
+| 90d | 2026-09-14 | 0 | 35 | 0 | 0 | 1 | 30 |
+| last180d | 2026-06-16 | 0 | 56 | 0 | 0 | 1 | 53 |
+| 360d | 2025-12-18 | 1 | 77 | 0 | 0 | 1 | 83 |
+| last720d | 2024-12-23 | 2 | 92 | 0 | 1 | 1 | 139 |
 
 ## Release assets
 
@@ -77,15 +77,6 @@ Lowest-scoring checks:
 | [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-gnu) | 2.2 MiB | `native/linux/x64/glibc` |
 | [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/toast). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.48.0` | ✅ latest |
-| Nix unstable | `0.48.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `toast` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:29:21Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:58:19Z._
