@@ -14,13 +14,13 @@ x install toast
 
 ## Code insight
 
-Total: **5,603** lines of code across **81** files in the top 5 languages.
+Total: **5,610** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 4,867 | 513 | 638 | 11 |
-| Yaml | 498 | 56 | 32 | 28 |
-| Sh | 196 | 66 | 65 | 31 |
+| Rust | 4,859 | 509 | 636 | 11 |
+| Yaml | 510 | 56 | 32 | 29 |
+| Sh | 199 | 67 | 66 | 32 |
 | Toml | 32 | 0 | 3 | 1 |
 | Svg | 10 | 0 | 0 | 10 |
 
@@ -41,41 +41,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.48.0` (2026-04-06)
+- **Latest**: `v0.48.1` (2026-12-13)
 - **Last commit**: 2026-12-13
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,636 · **Forks**: 40 · **Open issues**: 44 · **Contributors**: 10
+- **Stars**: 1,636 · **Forks**: 40 · **Open issues**: 44 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 565 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 10 · **Commits**: 1113
+- **Releases**: 64 · **Merged PRs**: 568 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 10 · **Commits**: 1116
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 15 | 0 | 0 | 1 | 8 |
-| last60d | 2026-10-14 | 0 | 23 | 0 | 0 | 1 | 20 |
-| 90d | 2026-09-14 | 0 | 35 | 0 | 0 | 1 | 30 |
-| last180d | 2026-06-16 | 0 | 56 | 0 | 0 | 1 | 53 |
-| 360d | 2025-12-18 | 1 | 77 | 0 | 0 | 1 | 83 |
-| last720d | 2024-12-23 | 2 | 92 | 0 | 1 | 1 | 139 |
+| 30d | 2026-11-14 | 1 | 18 | 0 | 0 | 1 | 11 |
+| last60d | 2026-10-15 | 1 | 26 | 0 | 0 | 1 | 23 |
+| 90d | 2026-09-15 | 1 | 38 | 0 | 0 | 1 | 33 |
+| last180d | 2026-06-17 | 1 | 59 | 0 | 0 | 1 | 56 |
+| 360d | 2025-12-19 | 2 | 80 | 0 | 0 | 1 | 86 |
+| last720d | 2024-12-24 | 3 | 95 | 0 | 1 | 1 | 142 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [toast-aarch64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-aarch64-apple-darwin) | 1.9 MiB | `native/darwin/arm64` |
-| [toast-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-aarch64-pc-windows-msvc.exe) | 1.6 MiB | `native/win/arm64` |
-| [toast-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-aarch64-unknown-linux-gnu) | 2.2 MiB | `native/linux/arm64/glibc` |
-| [toast-aarch64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-aarch64-unknown-linux-musl) | 2.3 MiB | `native/linux/arm64/musl` |
-| [toast-x86_64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-apple-darwin) | 2.0 MiB | `native/darwin/x64` |
-| [toast-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-pc-windows-msvc.exe) | 1.9 MiB | `native/win/x64` |
-| [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-gnu) | 2.2 MiB | `native/linux/x64/glibc` |
-| [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.0/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
+| [toast-aarch64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-apple-darwin) | 2.1 MiB | `native/darwin/arm64` |
+| [toast-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-pc-windows-msvc.exe) | 1.6 MiB | `native/win/arm64` |
+| [toast-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-gnu) | 2.3 MiB | `native/linux/arm64/glibc` |
+| [toast-aarch64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-musl) | 2.4 MiB | `native/linux/arm64/musl` |
+| [toast-x86_64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-apple-darwin) | 2.1 MiB | `native/darwin/x64` |
+| [toast-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-pc-windows-msvc.exe) | 1.9 MiB | `native/win/x64` |
+| [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-unknown-linux-gnu) | 2.3 MiB | `native/linux/x64/glibc` |
+| [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:58:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:11:34Z._
