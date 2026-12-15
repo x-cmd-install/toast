@@ -14,14 +14,14 @@ x install toast
 
 ## Code insight
 
-Total: **5,610** lines of code across **83** files in the top 5 languages.
+Total: **5,611** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 4,859 | 509 | 636 | 11 |
 | Yaml | 510 | 56 | 32 | 29 |
 | Sh | 199 | 67 | 66 | 32 |
-| Toml | 32 | 0 | 3 | 1 |
+| Toml | 33 | 0 | 3 | 1 |
 | Svg | 10 | 0 | 0 | 10 |
 
 ## OpenSSF Scorecard
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.1` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 8
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 568 · **Open PRs**: 0 · **Closed issues**: 34 · **Open issues**: 10 · **Commits**: 1116
+- **Releases**: 64 · **Merged PRs**: 570 · **Open PRs**: 0 · **Closed issues**: 36 · **Open issues**: 8 · **Commits**: 1118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 18 | 0 | 0 | 1 | 11 |
-| last60d | 2026-10-15 | 1 | 26 | 0 | 0 | 1 | 23 |
-| 90d | 2026-09-15 | 1 | 38 | 0 | 0 | 1 | 33 |
-| last180d | 2026-06-17 | 1 | 59 | 0 | 0 | 1 | 56 |
-| 360d | 2025-12-19 | 2 | 80 | 0 | 0 | 1 | 86 |
-| last720d | 2024-12-24 | 3 | 95 | 0 | 1 | 1 | 142 |
+| 30d | 2026-11-15 | 1 | 14 | 0 | 1 | 0 | 13 |
+| last60d | 2026-10-16 | 1 | 27 | 0 | 1 | 0 | 25 |
+| 90d | 2026-09-16 | 1 | 39 | 0 | 1 | 0 | 35 |
+| last180d | 2026-06-18 | 1 | 61 | 0 | 1 | 0 | 58 |
+| 360d | 2025-12-20 | 2 | 82 | 0 | 1 | 0 | 88 |
+| last720d | 2024-12-25 | 3 | 97 | 0 | 2 | 0 | 144 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:11:34Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:34:17Z._
