@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2155232,
       "digest": "sha256:3a18f99a69cf24bd6ee177d3b59b37c35e943961c8aa58e850e0fbd0ad3cf448",
-      "download_count": 22,
+      "download_count": 38,
       "created_at": "2026-12-13T17:13:29Z",
       "updated_at": "2026-12-13T17:13:30Z",
       "browser_download_url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-apple-darwin"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2450664,
       "digest": "sha256:6aefaf8241a88a615b9b73c521ef0a3a3d725c5183eff4e92cf04ddc08919231",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-13T17:13:28Z",
       "updated_at": "2026-12-13T17:13:29Z",
       "browser_download_url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-gnu"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2550144,
       "digest": "sha256:cfe00152056b107c8627095bda4567314d28f3eb3713f2ef94d09421f45ae77c",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-13T17:13:28Z",
       "updated_at": "2026-12-13T17:13:29Z",
       "browser_download_url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-musl"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2429904,
       "digest": "sha256:9603fae72058f485ea4b481a96fa577b40933a3d792a65dfdf6ea8ecd10939c2",
-      "download_count": 249,
+      "download_count": 280,
       "created_at": "2026-12-13T17:13:28Z",
       "updated_at": "2026-12-13T17:13:29Z",
       "browser_download_url": "https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-unknown-linux-gnu"
