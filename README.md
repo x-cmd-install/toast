@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 572 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 7 · **Commits**: 1120
+- **Releases**: 64 · **Merged PRs**: 572 · **Open PRs**: 1 · **Closed issues**: 37 · **Open issues**: 7 · **Commits**: 1120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 15 | 0 | 1 | 0 | 15 |
-| last60d | 2026-10-21 | 1 | 27 | 0 | 1 | 0 | 27 |
-| 90d | 2026-09-21 | 1 | 37 | 0 | 1 | 0 | 37 |
-| last180d | 2026-06-23 | 1 | 60 | 0 | 1 | 0 | 60 |
-| 360d | 2025-12-25 | 2 | 84 | 0 | 1 | 0 | 90 |
-| last720d | 2024-12-30 | 3 | 99 | 0 | 2 | 0 | 146 |
+| 30d | 2026-11-21 | 1 | 14 | 1 | 1 | 0 | 14 |
+| last60d | 2026-10-22 | 1 | 27 | 1 | 1 | 0 | 25 |
+| 90d | 2026-09-22 | 1 | 35 | 1 | 1 | 0 | 34 |
+| last180d | 2026-06-24 | 1 | 60 | 1 | 1 | 0 | 59 |
+| 360d | 2025-12-26 | 2 | 84 | 1 | 1 | 0 | 90 |
+| last720d | 2024-12-31 | 3 | 99 | 1 | 2 | 0 | 146 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:46:50Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:26:23Z._
