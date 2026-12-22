@@ -14,13 +14,13 @@ x install toast
 
 ## 代码洞察
 
-合计: **5,611** 行代码（覆盖前 5 种语言、共 **83** 个文件）。
+合计: **5,638** 行代码（覆盖前 5 种语言、共 **83** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 4,859 | 509 | 636 | 11 |
 | Yaml | 510 | 56 | 32 | 29 |
-| Sh | 199 | 67 | 66 | 32 |
+| Sh | 226 | 65 | 66 | 32 |
 | Toml | 33 | 0 | 3 | 1 |
 | Svg | 10 | 0 | 0 | 10 |
 
@@ -41,9 +41,9 @@ x install toast
 
 ## 发布
 
-- **最新版本**: `v0.48.1` (2026-12-13)
-- **最近提交**: 2026-12-19
-- **Release 含资产**: 8 个
+- **最新版本**: `v0.48.2` (2026-12-21)
+- **最近提交**: 2026-12-21
+- **Release 含资产**: 9 个
 
 ## 流行度
 
@@ -51,31 +51,32 @@ x install toast
 
 ## 累计统计
 
-- **发布数**: 64 · **已合并 PR**: 572 · **开放 PR**: 1 · **已关闭 issue**: 37 · **开放 issue**: 7 · **提交数**: 1120
+- **发布数**: 65 · **已合并 PR**: 573 · **开放 PR**: 0 · **已关闭 issue**: 37 · **开放 issue**: 7 · **提交数**: 1121
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 14 | 1 | 1 | 0 | 14 |
-| last60d | 2026-10-22 | 1 | 27 | 1 | 1 | 0 | 25 |
-| 90d | 2026-09-22 | 1 | 35 | 1 | 1 | 0 | 34 |
-| last180d | 2026-06-24 | 1 | 60 | 1 | 1 | 0 | 59 |
-| 360d | 2025-12-26 | 2 | 84 | 1 | 1 | 0 | 90 |
-| last720d | 2024-12-31 | 3 | 99 | 1 | 2 | 0 | 146 |
+| 30d | 2026-11-22 | 2 | 15 | 0 | 1 | 0 | 15 |
+| last60d | 2026-10-23 | 2 | 28 | 0 | 1 | 0 | 26 |
+| 90d | 2026-09-23 | 2 | 35 | 0 | 1 | 0 | 35 |
+| last180d | 2026-06-25 | 2 | 61 | 0 | 1 | 0 | 60 |
+| 360d | 2025-12-27 | 3 | 85 | 0 | 1 | 0 | 91 |
+| last720d | 2025-01-01 | 4 | 100 | 0 | 2 | 0 | 147 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [toast-aarch64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-apple-darwin) | 2.1 MiB | `native/darwin/arm64` |
-| [toast-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-pc-windows-msvc.exe) | 1.6 MiB | `native/win/arm64` |
-| [toast-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-gnu) | 2.3 MiB | `native/linux/arm64/glibc` |
-| [toast-aarch64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-aarch64-unknown-linux-musl) | 2.4 MiB | `native/linux/arm64/musl` |
-| [toast-x86_64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-apple-darwin) | 2.1 MiB | `native/darwin/x64` |
-| [toast-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-pc-windows-msvc.exe) | 1.9 MiB | `native/win/x64` |
-| [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-unknown-linux-gnu) | 2.3 MiB | `native/linux/x64/glibc` |
-| [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.1/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
+| [toast-aarch64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-aarch64-apple-darwin) | 2.1 MiB | `native/darwin/arm64` |
+| [toast-aarch64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-aarch64-pc-windows-msvc.exe) | 1.6 MiB | `native/win/arm64` |
+| [toast-aarch64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-aarch64-unknown-linux-gnu) | 2.3 MiB | `native/linux/arm64/glibc` |
+| [toast-aarch64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-aarch64-unknown-linux-musl) | 2.4 MiB | `native/linux/arm64/musl` |
+| [toast-x86_64-apple-darwin](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-apple-darwin) | 2.1 MiB | `native/darwin/x64` |
+| [toast-x86_64-pc-windows-msvc.exe](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-pc-windows-msvc.exe) | 1.9 MiB | `native/win/x64` |
+| [toast-x86_64-unknown-linux-gnu](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-unknown-linux-gnu) | 2.3 MiB | `native/linux/x64/glibc` |
+| [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
+| [toast.1](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast.1) | 3.3 KiB | `other` |
 
 ## 改进这些数据
 
@@ -86,4 +87,4 @@ toast 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:26:24Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:49:47Z._
