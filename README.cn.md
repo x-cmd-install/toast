@@ -57,12 +57,12 @@ x install toast
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 15 | 0 | 1 | 0 | 15 |
-| last60d | 2026-10-23 | 2 | 28 | 0 | 1 | 0 | 26 |
-| 90d | 2026-09-23 | 2 | 35 | 0 | 1 | 0 | 35 |
-| last180d | 2026-06-25 | 2 | 61 | 0 | 1 | 0 | 60 |
-| 360d | 2025-12-27 | 3 | 85 | 0 | 1 | 0 | 91 |
-| last720d | 2025-01-01 | 4 | 100 | 0 | 2 | 0 | 147 |
+| 30d | 2026-11-23 | 2 | 15 | 0 | 1 | 0 | 15 |
+| last60d | 2026-10-24 | 2 | 28 | 0 | 1 | 0 | 26 |
+| 90d | 2026-09-24 | 2 | 35 | 0 | 1 | 0 | 35 |
+| last180d | 2026-06-26 | 2 | 61 | 0 | 1 | 0 | 60 |
+| 360d | 2025-12-28 | 3 | 85 | 0 | 1 | 0 | 91 |
+| last720d | 2025-01-02 | 4 | 100 | 0 | 2 | 0 | 147 |
 
 ## Release 资产
 
@@ -78,6 +78,15 @@ x install toast
 | [toast-x86_64-unknown-linux-musl](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-unknown-linux-musl) | 2.4 MiB | `native/linux/x64/musl` |
 | [toast.1](https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast.1) | 3.3 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/toast) 上共有 **12** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.48.2` | ✅ latest |
+| Nix unstable | `0.48.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 toast 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `toast` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +96,4 @@ toast 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:49:47Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:43:15Z._
