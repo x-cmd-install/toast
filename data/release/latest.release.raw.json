@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2429928,
       "digest": "sha256:4dd660cfe214923a59549d94d828907dd188d150b74ae24f27a9d695fd944c40",
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2026-12-21T06:35:07Z",
       "updated_at": "2026-12-21T06:35:08Z",
       "browser_download_url": "https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-unknown-linux-gnu"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2565112,
       "digest": "sha256:b3167bf6c0d85977b4e3ff2035f2b53b380e78c0f81f6c94920ecd8bb51d7a8f",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-12-21T06:35:07Z",
       "updated_at": "2026-12-21T06:35:11Z",
       "browser_download_url": "https://github.com/stepchowfun/toast/releases/download/v0.48.2/toast-x86_64-unknown-linux-musl"
