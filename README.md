@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,636 · **Forks**: 40 · **Open issues**: 44 · **Contributors**: 11
+- **Stars**: 1,635 · **Forks**: 40 · **Open issues**: 44 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 15 | 0 | 1 | 0 | 15 |
-| last60d | 2026-10-25 | 2 | 26 | 0 | 1 | 0 | 26 |
-| 90d | 2026-09-25 | 2 | 35 | 0 | 1 | 0 | 35 |
-| last180d | 2026-06-27 | 2 | 60 | 0 | 1 | 0 | 60 |
-| 360d | 2025-12-29 | 3 | 85 | 0 | 1 | 0 | 91 |
-| last720d | 2025-01-03 | 4 | 98 | 0 | 2 | 0 | 147 |
+| 30d | 2026-11-25 | 2 | 15 | 0 | 1 | 0 | 15 |
+| last60d | 2026-10-26 | 2 | 26 | 0 | 1 | 0 | 26 |
+| 90d | 2026-09-26 | 2 | 35 | 0 | 1 | 0 | 35 |
+| last180d | 2026-06-28 | 2 | 60 | 0 | 1 | 0 | 60 |
+| 360d | 2025-12-30 | 3 | 85 | 0 | 1 | 0 | 91 |
+| last720d | 2025-01-04 | 4 | 98 | 0 | 2 | 0 | 143 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:14:20Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:14:17Z._
