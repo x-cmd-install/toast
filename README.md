@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.48.2` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-30
 - **Assets in release**: 9
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 573 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 7 · **Commits**: 1121
+- **Releases**: 65 · **Merged PRs**: 574 · **Open PRs**: 0 · **Closed issues**: 37 · **Open issues**: 7 · **Commits**: 1122
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 15 | 0 | 1 | 0 | 14 |
-| last60d | 2026-10-31 | 2 | 26 | 0 | 1 | 0 | 25 |
-| 90d | 2026-10-01 | 2 | 35 | 0 | 1 | 0 | 33 |
-| last180d | 2026-07-03 | 2 | 58 | 0 | 1 | 0 | 58 |
-| 360d | 2026-01-04 | 3 | 85 | 0 | 1 | 0 | 91 |
-| last720d | 2025-01-09 | 4 | 97 | 0 | 2 | 0 | 141 |
+| 30d | 2026-12-01 | 2 | 15 | 0 | 1 | 0 | 15 |
+| last60d | 2026-11-01 | 2 | 26 | 0 | 1 | 0 | 26 |
+| 90d | 2026-10-02 | 2 | 36 | 0 | 1 | 0 | 34 |
+| last180d | 2026-07-04 | 2 | 59 | 0 | 1 | 0 | 59 |
+| 360d | 2026-01-05 | 3 | 86 | 0 | 1 | 0 | 92 |
+| last720d | 2025-01-10 | 4 | 98 | 0 | 2 | 0 | 142 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for toast lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:23:14Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:07Z._
